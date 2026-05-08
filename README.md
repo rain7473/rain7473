@@ -9,7 +9,7 @@ Desarrollador de Software de Panama 🇵🇦
 
 Me enfoco en el desarrollo de **software a medida**, creando soluciones prácticas para empresas, negocios y emprendimientos que necesitan mejorar sus procesos mediante herramientas digitales.
 
-Actualmente trabajo en proyectos relacionados con:
+Trabajando en proyectos relacionados con:
 
 - 🖥️ Aplicaciones de escritorio
 - 📱 Aplicaciones móviles Android
@@ -67,17 +67,6 @@ Aplicación móvil de tienda de tecnología desarrollada en **Kotlin**, con cone
 
 ---
 
-## 📌 Actualmente estoy profundizando en
-
-- ☁️ Servicios en la nube con AWS
-- 🖥️ Configuración y despliegue de servidores
-- 🔌 Desarrollo y consumo de APIs REST
-- 🧪 Pruebas automatizadas de software
-- 📊 Pruebas de rendimiento y carga con JMeter
-- 🔐 Buenas prácticas de seguridad en aplicaciones
-- 🗄️ Integración de bases de datos locales y en la nube
-- ⚙️ Automatización de procesos y despliegues
----
 
 ## 📊 Estadísticas de GitHub
 
@@ -96,10 +85,3 @@ Aplicación móvil de tienda de tecnología desarrollada en **Kotlin**, con cone
 - Bases de datos
 - Automatización de procesos
 
----
-
-## 📫 Contacto
-
-[![GitHub](https://img.shields.io/badge/GitHub-rain7473-181717?style=for-the-badge&logo=github)](https://github.com/rain7473)
-
----
